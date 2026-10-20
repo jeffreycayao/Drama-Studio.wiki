@@ -34,4 +34,4 @@ See [[Updates]].
 
 ### How do I report a bug or suggest a feature?
 
-Tell us on [Discord](https://discord.gg/5nAZVQ7K4), open an [issue](https://github.com/jeffreycayao/Drama-Studio/issues), or use **Settings › Send Feedback** in the app. Report security problems privately, as described in the [security policy](https://github.com/jeffreycayao/Drama-Studio/security/policy), never in a public issue.
+In the app (version 0.6.7 and later), click **Report a bug** at the top, next to Help. Describe what happened, and Drama Studio opens a filled-in issue on GitHub for you to check and submit (you need a free GitHub account). You can also tell us on [Discord](https://discord.gg/5nAZVQ7K4), open an [issue](https://github.com/jeffreycayao/Drama-Studio/issues) yourself, or use **Settings › Send Feedback**. Report security problems privately, as described in the [security policy](https://github.com/jeffreycayao/Drama-Studio/security/policy), never in a public issue.
