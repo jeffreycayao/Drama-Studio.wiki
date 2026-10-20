@@ -1,0 +1,1 @@
+Drama Studio is free software under the GNU GPL v3. In the app, press **F1** for the Help Center. · [Discord](https://discord.gg/5nAZVQ7K4) · [Report a security problem](https://github.com/jeffreycayao/Drama-Studio/security/policy)
