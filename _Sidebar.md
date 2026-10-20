@@ -20,3 +20,4 @@
 - [Releases](https://github.com/jeffreycayao/Drama-Studio/releases)
 - [Discord](https://discord.gg/5nAZVQ7K4)
 - [jepoy.dev](http://jepoy.dev/)
+- [Sponsor](https://jepoy.dev/sponsor#support-form)

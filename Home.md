@@ -24,4 +24,5 @@ Drama Studio has a full **Help Center**: press **F1**, or click **Help** at the 
 - Releases and downloads: [github.com/jeffreycayao/Drama-Studio/releases](https://github.com/jeffreycayao/Drama-Studio/releases)
 - Discord community: [discord.gg/5nAZVQ7K4](https://discord.gg/5nAZVQ7K4)
 - Website: [jepoy.dev](http://jepoy.dev/)
+- Sponsor: [jepoy.dev/sponsor](https://jepoy.dev/sponsor#support-form)
 - Report a security problem privately: [Security policy](https://github.com/jeffreycayao/Drama-Studio/security/policy)
